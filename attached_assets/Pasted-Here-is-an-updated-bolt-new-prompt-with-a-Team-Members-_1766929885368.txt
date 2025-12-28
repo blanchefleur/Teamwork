@@ -1,0 +1,215 @@
+Here is an **updated bolt.new prompt** with a **Team Members / Staff Directory section**, including photos, names, roles, and emails.
+
+You can copy and paste this directly into bolt.new to generate the site.
+
+---
+
+# ✅ **UPDATED BOLT.NEW WEBSITE GENERATOR PROMPT (WITH TEAM MEMBERS SECTION)**
+
+```
+Build a complete, modern, mobile-responsive website for **Teamwork Bible College**, 
+a theological institute in Aba, Nigeria. Use clean UI, academic styling, and 
+professional Christian-themed design. Structure the website exactly as outlined 
+below, and generate placeholder text, components, navigation, and layout for each section.
+
+=======================================
+     WEBSITE STRUCTURE & CONTENT
+=======================================
+
+MAIN MENU:
+1. Home
+2. About Us
+   - Our Story (The Genesis)
+   - Vision & Mission
+   - Objectives
+   - Leadership & Governance
+   - Affiliations & Collaboration
+   - Infrastructure & Campuses
+3. Academics
+   - Certificate Programmes
+   - Diploma Programmes
+   - First Degree Programmes
+   - Higher Degree Programmes
+   - Departments (Theology, Ministerial Studies)
+   - Course Catalogue
+4. Admissions
+   - How to Apply
+   - Entry Requirements
+   - Fees & Payment Options
+   - Academic Calendar
+   - Student Support Services
+5. Online & Flexible Learning
+   - Online Bible School
+   - Part-Time & Evening Programmes
+   - Distance Learning
+6. Student Life
+   - Student Housing
+   - Enrollment Statistics
+   - Mentoring & Support
+   - Life On Campus
+7. Resources
+   - Downloads
+   - Course Descriptions
+   - Academic Regulations
+   - Grading & Credit Policies
+8. Team Members (Staff Directory)
+9. Contact Us
+
+=======================================
+         TEAM MEMBERS SECTION
+=======================================
+Create a full “Team Members / Staff Directory” page.
+
+This page should include:
+
+- A header titled **“Meet Our Team”**
+- Intro text about leadership, faculty, and administrative staff
+- A clean grid layout (3–4 cards per row on desktop, 1–2 on mobile)
+- Each staff profile should have:
+  • Staff photo placeholder  
+  • Full name  
+  • Title / Role  
+  • Department (if applicable)  
+  • Email address  
+  • Optional: phone number or office location  
+- Style the cards with rounded corners, soft shadows, and academic colour theme
+- Provide placeholder entries for at least:
+  • Rector / Provost  
+  • Registrar  
+  • Director of Academics  
+  • Director of Administration  
+  • Theology Department Head  
+  • Ministerial Studies Department Head  
+  • Bursar / Finance Officer  
+  • ICT Officer  
+  • Faculty Members  
+  • Administrative Assistants  
+- Ensure the directory is expandable so more staff can be added later
+
+=======================================
+      SEO KEYWORDS TO INTEGRATE
+=======================================
+(Integrate naturally throughout the pages)
+
+Primary Keywords:
+- bible college in nigeria
+- theological seminary nigeria
+- ministry training school nigeria
+- christian leadership training
+- online bible school nigeria
+
+Secondary Keywords:
+- certificate in christian ministry
+- diploma in theology
+- pastoral training nigeria
+- biblical studies nigeria
+- discipleship and spiritual formation
+
+Long-Tail Keywords:
+- affordable bible college nigeria
+- flexible theological education
+- part-time bible school
+- online theology courses nigeria
+
+Differentiator Keywords:
+- hands-on ministry training
+- doctrinally sound theological education
+- practical ministry development
+- christ-centered leadership mentoring
+
+=======================================
+PAGE-BY-PAGE OUTLINE (All content must be generated)
+=======================================
+
+HOME PAGE:
+- Hero section
+- About intro
+- Featured programs
+- Why Choose Us section
+- Highlights & quick links
+
+ABOUT US:
+- Genesis story
+- Vision & Mission
+- Objectives
+- Leadership & governance
+- Affiliations
+- Infrastructure (3 campuses)
+
+ACADEMICS:
+- Overview
+- Certificate, Diploma, Degree, Masters
+- Departments
+- Course catalogue (Class 101–501)
+
+ADMISSIONS:
+- Apply flow
+- Requirements
+- Tuition (placeholder values)
+- Calendar
+- Student support
+
+ONLINE LEARNING:
+- Online Bible School
+- Distance learning
+- Part-time programs
+
+STUDENT LIFE:
+- Housing
+- Enrollment stats
+- Mentoring
+- Campus community
+
+RESOURCES:
+- Handbooks
+- Forms
+- Academic regulations
+- Grading/GPA/Credit system
+
+TEAM MEMBERS:
+(As described earlier — full staff directory page with cards)
+
+CONTACT US:
+- Contact form
+- Email & phone
+- Addresses (3 campuses)
+- Map placeholder
+
+=======================================
+DESIGN & STYLE GUIDELINES
+=======================================
+- Academic, spiritual, clean design
+- Blue + gold or white + gold palette
+- TailwindCSS or React components (bolt default)
+- High-quality Christian academic placeholder images
+- Responsive grid layouts
+- Sticky navigation
+- CTA buttons like “Apply Now”, “Explore Programmes”, “Start Online Classes”
+
+=======================================
+OUTPUT FORMAT
+=======================================
+Generate:
+- Full website structure
+- All pages & sections
+- Navigation + footer
+- All UI components
+- Placeholder content
+- Responsive layout with clean styling
+- Ready-to-edit code
+=======================================
+
+Create the complete site using the full specification above.
+```
+
+---
+
+If you'd like, I can also generate:
+
+🔹 **A shorter version of this prompt**
+🔹 **A React-specific version**
+🔹 **A Tailwind-only version**
+🔹 **An SEO-focused version**
+🔹 **An AI-website-builder-friendly version**
+
+Just tell me!
